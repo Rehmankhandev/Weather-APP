@@ -1,0 +1,40 @@
+body{
+    background-color: #d38ad8;
+    font-family: arial,sans-serif;
+}
+.Weather_box{
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 8px rgba(0, 0, 1, 1);
+    color: #bb3bc5;
+}
+
+input{
+    width: 70%;
+    padding: 8px;
+    margin-bottom: 10px;
+    outline-color:#bb3bc5;
+    border-radius: 7px;
+}
+
+button{
+    padding: 8px 15px;
+    background-color:#f6f2f6;
+    color:#bb3bc5;
+    border-radius: 7px;
+}
+button:hover{
+    background-color: #bb3bc5;
+    color: white;
+    outline-color: #f6f2f6;
+}
+
+#result{
+    margin-top: 20px;
+    font-size: 14px;
+    color: #bb3bc5;
+}
